@@ -3,13 +3,13 @@ $report = new OverviewReport($_POST['start'], $_POST['period']);
 $plots = $report->getPlotData();
 
 ?>
-<script type="text/javascript" src="js/raphael-min.js?a1114e5"></script>
-<script type="text/javascript" src="js/g.raphael.js?a1114e5"></script>
-<script type="text/javascript" src="js/g.line-min.js?a1114e5"></script>
-<script type="text/javascript" src="js/g.dot-min.js?a1114e5"></script>
-<script type="text/javascript" src="js/dashboard.inc.js?a1114e5"></script>
+<script type="text/javascript" src="js/raphael-min.js?1f93c38"></script>
+<script type="text/javascript" src="js/g.raphael.js?1f93c38"></script>
+<script type="text/javascript" src="js/g.line-min.js?1f93c38"></script>
+<script type="text/javascript" src="js/g.dot-min.js?1f93c38"></script>
+<script type="text/javascript" src="js/dashboard.inc.js?1f93c38"></script>
 
-<link rel="stylesheet" type="text/css" href="css/dashboard.css?a1114e5"/>
+<link rel="stylesheet" type="text/css" href="css/dashboard.css?1f93c38"/>
 
 <form method="post" action="dashboard.php">
 <div id="basic_search">
