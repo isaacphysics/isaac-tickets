@@ -48,6 +48,7 @@ if($_POST && !$errors):
         switch(strtolower($_POST['a'])):
         case 'postnote': /* Post Internal Note */
             $vars = $_POST;
+            unset($vars['attachments'], $vars['files']);
             $vars['files'] = $note_attachments_form->getField('attachments')->getFiles();
 
             $wasOpen = ($task->isOpen());
@@ -76,6 +77,7 @@ if($_POST && !$errors):
             break;
         case 'postreply': /* Post an update */
             $vars = $_POST;
+            unset($vars['attachments'], $vars['files']);
             $vars['files'] = $reply_attachments_form->getField('attachments')->getFiles();
 
             $wasOpen = ($task->isOpen());
@@ -207,8 +209,8 @@ if ($thisstaff->hasPerm(TaskModel::PERM_CREATE, false)) {
 }
 
 
-$ost->addExtraHeader('<script type="text/javascript" src="js/ticket.js?a1114e5"></script>');
-$ost->addExtraHeader('<script type="text/javascript" src="js/thread.js?a1114e5"></script>');
+$ost->addExtraHeader('<script type="text/javascript" src="js/ticket.js?1f93c38"></script>');
+$ost->addExtraHeader('<script type="text/javascript" src="js/thread.js?1f93c38"></script>');
 $ost->addExtraHeader('<meta name="tip-namespace" content="tasks.queue" />',
     "$('#content').data('tipNamespace', 'tasks.queue');");
 
